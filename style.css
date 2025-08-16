@@ -1,0 +1,79 @@
+.home {
+  background-image: url('assets/images/bg-pattern.svg');
+  background-size: cover;
+  background-position: center;
+}
+
+/* Efek saat hover seluruh area brand */
+.brand-hover:hover .logo-hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px rgba(13, 110, 253, 0.6); /* Biru glow */
+  transition: all 0.3s ease;
+}
+
+.brand-hover:hover .name-hover {
+  color: #0d6efd !important; /* Bootstrap primary */
+  text-decoration: underline;
+  transition: all 0.3s ease;
+}
+
+/* Smooth saat tidak hover */
+.logo-hover, .name-hover {
+  transition: all 0.3s ease;
+}
+
+
+  .nav-link-custom {
+    color: #fff !important;
+    font-weight: 500;
+    position: relative;
+    transition: color 0.3s ease;
+  }
+
+  .nav-link-custom::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #0d6efd;
+    transition: 0.3s;
+  }
+
+  .nav-link-custom:hover::after {
+    width: 100%;
+  }
+
+  .nav-link-custom:hover {
+    color: #0d6efd !important;
+  }
+
+  .custom-paragraph {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.1rem; /* Ukuran sedang */
+  line-height: 1.8;  /* Spasi antar baris */
+  color: #333333;    /* Lebih gelap dari text-dark, lebih elegan */
+  margin-bottom: 1.5rem;
+}
+
+  .tech-logo {
+    width: 48px;
+    height: 48px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    cursor: pointer;
+  }
+
+  .tech-logo:hover {
+    transform: scale(1.15);
+    filter: drop-shadow(0 0 6px rgba(13, 110, 253, 0.5)); /* efek glow biru */
+  }
+
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  }
+
+
+
